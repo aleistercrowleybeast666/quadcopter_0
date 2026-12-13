@@ -1,0 +1,105 @@
+{
+  "archive": "NanoV1_R1.epro2",
+  "sha256": "52e7f358343d9be19c575ddec905404686dbe7e07b27e4fd8b77c80433ec8a10",
+  "documents": {
+    "FOOTPRINT": 27,
+    "SYMBOL": 111,
+    "DEVICE": 111,
+    "BOARD": 1,
+    "SCH": 1,
+    "SCH_PAGE": 5,
+    "PCB": 1
+  },
+  "components": 111,
+  "sides": {
+    "1": 69,
+    "2": 42
+  },
+  "schematic_wires": 327,
+  "matched_pins": 358,
+  "unconnected": 11,
+  "mounting_holes": [
+    [
+      -15.25,
+      -15.25,
+      2.2
+    ],
+    [
+      -15.25,
+      15.25,
+      2.2
+    ],
+    [
+      15.25,
+      -15.25,
+      2.2
+    ],
+    [
+      15.25,
+      15.25,
+      2.2
+    ]
+  ],
+  "layers": {
+    "1": "TOP",
+    "15": "SIGNAL",
+    "16": "SIGNAL",
+    "2": "BOTTOM"
+  },
+  "poured_pieces": {
+    "8295de99a68d841f": 29,
+    "e1e3291e951b5403": 2,
+    "0be50df9d45a4d79": 4,
+    "9d22fbcb7604e45d": 17
+  },
+  "teardrops": 290,
+  "audit": {
+    "pad": 358,
+    "track": 971,
+    "via": 197,
+    "fill": 342,
+    "nets": 71,
+    "teardrop_pairs": 290,
+    "uncovered_candidates": 524,
+    "records": 302,
+    "nearby_gap_mm": {
+      "fill/fill": 0.222308,
+      "fill/pad": 0.170891,
+      "fill/track": 0.191392,
+      "fill/via": 0.166604,
+      "pad/pad": 0.2,
+      "pad/track": 0.154999,
+      "pad/via": 0.155788,
+      "track/track": 0.16,
+      "track/via": 0.161691,
+      "via/via": 0.158276
+    },
+    "errors": {},
+    "warnings": {
+      "ep_filled_via_required": 4
+    }
+  },
+  "first_errors": [],
+  "first_warnings": [
+    {
+      "issue": "ep_filled_via_required",
+      "via": "40a28a4110413cf3",
+      "pad": "U1.49"
+    },
+    {
+      "issue": "ep_filled_via_required",
+      "via": "161868a89c5a67dc",
+      "pad": "U1.49"
+    },
+    {
+      "issue": "ep_filled_via_required",
+      "via": "14357526a88fd8ce",
+      "pad": "U1.49"
+    },
+    {
+      "issue": "ep_filled_via_required",
+      "via": "d59a7aec09cc887b",
+      "pad": "U1.49"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "parts": [
+    {"ref":"U100","value":"ICM-42688-P","lcsc":"C1850418","package":"ICM42688_LGA14","group":"imu","pins":["SPI1_MISO",null,null,"IMU_DRDY","3V3","GND","GND","3V3","IMU_FSYNC",null,null,"IMU_CS","SPI1_SCK","SPI1_MOSI"],"names":["SDO","RESV","RESV","INT1","VDDIO","GND","RESV_GND","VDD","INT2/FSYNC","RESV","RESV","CS","SCLK","SDI"]},
+    {"ref":"C100","value":"10nF","package":"0402","group":"imu","pins":["3V3","GND"]},
+    {"ref":"C101","value":"100nF","package":"0402","group":"imu","pins":["3V3","GND"]},
+    {"ref":"C102","value":"2.2uF","package":"0603","group":"imu","pins":["3V3","GND"]},
+    {"ref":"R100","value":"10k","package":"0402","group":"imu","pins":["3V3","IMU_CS"]},
+    {"ref":"R101","value":"1k","package":"0402","group":"imu","pins":["IMU_FSYNC","GND"]},
+
+    {"ref":"U101","value":"BMP390","lcsc":"C5124834","package":"BMP390_LGA10","group":"baro","pins":["3V3","SPI2_SCK","GND","SPI2_MOSI","SPI2_MISO","BARO_CS","BARO_INT","GND","GND","3V3"],"names":["VDDIO","SCK","VSS","SDI","SDO","CSB","INT","VSS","VSS","VDD"]},
+    {"ref":"C103","value":"100nF","package":"0402","group":"baro","pins":["3V3","GND"]},
+    {"ref":"C104","value":"100nF","package":"0402","group":"baro","pins":["3V3","GND"]},
+    {"ref":"R102","value":"10k","package":"0402","group":"baro","pins":["3V3","BARO_CS"]},
+
+    {"ref":"U102","value":"W25Q128JVSIQ","lcsc":"C97521","package":"SOIC8_208","group":"flash","pins":["FLASH_CS","SPI2_MISO","FLASH_WP","GND","SPI2_MOSI","SPI2_SCK","FLASH_HOLD","3V3"],"names":["CS","DO","WP","GND","DI","CLK","HOLD","VCC"]},
+    {"ref":"C105","value":"100nF","package":"0402","group":"flash","pins":["3V3","GND"]},
+    {"ref":"R103","value":"10k","package":"0402","group":"flash","pins":["3V3","FLASH_CS"]},
+    {"ref":"R104","value":"10k","package":"0402","group":"flash","pins":["3V3","FLASH_WP"]},
+    {"ref":"R105","value":"10k","package":"0402","group":"flash","pins":["3V3","FLASH_HOLD"]},
+
+    {"ref":"U103","value":"E28-2G4M12SX","package":"EBYTE_E28_2G4M12SX","group":"radio","pins":["3V3","GND","SPI2_MISO","SPI2_MOSI","SPI2_SCK","RF_CS","GND","GND","RF_RST","RF_BUSY","RF_DIO1",null,null,"GND"],"names":["VCC","GND","MISO","MOSI","SCK","NSS","GND","GND","NRESET","BUSY","DIO1","DIO2","DIO3","GND"]},
+    {"ref":"C106","value":"100nF","package":"0402","group":"radio","pins":["3V3","GND"]},
+    {"ref":"C107","value":"10uF","package":"0603","group":"radio","pins":["3V3","GND"]},
+    {"ref":"R106","value":"10k","package":"0402","group":"radio","pins":["3V3","RF_CS"]},
+
+    {"ref":"U104","value":"TPS22919DCKR","lcsc":"C2149796","package":"TI_DCK0006A","group":"fpv","pins":["VBAT","GND","FPV_EN",null,null,"FPV_1S"],"names":["IN","GND","ON","NC","QOD","VOUT"]},
+    {"ref":"C108","value":"10uF 10V","package":"0805","group":"fpv","pins":["VBAT","GND"]},
+    {"ref":"C109","value":"1uF 10V","package":"0603","group":"fpv","pins":["FPV_1S","GND"]},
+    {"ref":"R107","value":"100k","package":"0402","group":"fpv","pins":["FPV_EN","GND"]},
+    {"ref":"J100","value":"FPV 1S","package":"FPV_WIRE_2P","group":"fpv","pins":["FPV_1S","GND"],"names":["1S_SW","GND"]}
+  ],
+  "packages": {
+    "ICM42688_LGA14": {
+      "body":[3.0,2.5],
+      "pads":[
+        [-1.1625,0.75,0.475,0.25],[-1.1625,0.25,0.475,0.25],[-1.1625,-0.25,0.475,0.25],[-1.1625,-0.75,0.475,0.25],
+        [-0.5,-0.9125,0.25,0.475],[0,-0.9125,0.25,0.475],[0.5,-0.9125,0.25,0.475],
+        [1.1625,-0.75,0.475,0.25],[1.1625,-0.25,0.475,0.25],[1.1625,0.25,0.475,0.25],[1.1625,0.75,0.475,0.25],
+        [0.5,0.9125,0.25,0.475],[0,0.9125,0.25,0.475],[-0.5,0.9125,0.25,0.475]
+      ]
+    },
+    "BMP390_LGA10": {
+      "body":[2,2],
+      "pads":[
+        [0.25,0.7625,0.25,0.275],[-0.25,0.7625,0.25,0.275],
+        [-0.7625,0.5,0.275,0.25],[-0.7625,0,0.275,0.25],[-0.7625,-0.5,0.275,0.25],
+        [-0.25,-0.7625,0.25,0.275],[0.25,-0.7625,0.25,0.275],
+        [0.7625,-0.5,0.275,0.25],[0.7625,0,0.275,0.25],[0.7625,0.5,0.275,0.25]
+      ]
+    },
+    "EBYTE_E28_2G4M12SX": {
+      "body":[15,17.8],
+      "pads":[
+        [-7.3,6.21,1.8,0.8],[-7.3,4.94,1.8,0.8],[-7.3,3.67,1.8,0.8],[-7.3,2.40,1.8,0.8],
+        [-7.3,1.13,1.8,0.8],[-7.3,-0.14,1.8,0.8],[-7.3,-1.41,1.8,0.8],
+        [7.3,-1.41,1.8,0.8],[7.3,-0.14,1.8,0.8],[7.3,1.13,1.8,0.8],[7.3,2.40,1.8,0.8],
+        [7.3,3.67,1.8,0.8],[7.3,4.94,1.8,0.8],[7.3,6.21,1.8,0.8]
+      ]
+    },
+    "TI_DCK0006A": {
+      "body":[1.25,2.0],
+      "pads":[[-1.1,0.65,0.9,0.4],[-1.1,0,0.9,0.4],[-1.1,-0.65,0.9,0.4],[1.1,-0.65,0.9,0.4],[1.1,0,0.9,0.4],[1.1,0.65,0.9,0.4]]
+    },
+    "FPV_WIRE_2P": {
+      "body":[3.8,2.2],
+      "pads":[[-1,0,1.5,1.8],[1,0,1.5,1.8]]
+    }
+  }
+}
