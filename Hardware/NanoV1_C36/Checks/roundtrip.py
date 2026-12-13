@@ -313,6 +313,14 @@ def run(path=_PATH):
     keepouts = [v for v in pcb['REGION'].values()
                 if v['layerId']==12 and 'COPPER' in v['prohibitType']]
     _check(len(keepouts) >= 4, 'Missing mounting keepouts')
+    # A net can still be connected after losing a teardrop. Pin the actual
+    # terminal/track pairs to this revision, including net and copper layer.
+    pairs = sorted((v['layerId'], v['netName'], *sorted(v['refs']))
+                   for v in pcb['TEARDROP'].values())
+    fingerprint = hashlib.sha256(json.dumps(pairs).encode()).hexdigest()
+    _check(len(set(pairs)) == len(pairs) == 716 and
+           fingerprint == 'cfd582d8c749cb07000cdfd8659745d2a4fc8c798176305281ede76d46159bf3',
+           'C36 TD teardrop pair mismatch (missing, duplicate or reassigned)')
     records = [(k, i, v) for k in ('REGION','POUR','POURED','TEARDROP') for i,v in pcb[k].items()]
     data = dict(ids=ids, pads=pads, tracks=tracks, vias=vias, ep_via_exceptions=ep)
     result = audit.audit(data, records)

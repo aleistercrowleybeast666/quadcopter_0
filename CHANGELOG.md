@@ -1,5 +1,10 @@
 # 版本记录
 
+## C36 TD2 · 2026-12-13
+
+- [四层板](Hardware/NanoV1_C36/README.md)补 466 个泪滴，总计 716 个。增加[逐点复核表](Hardware/NanoV1_C36/junctions.csv)及端点回归检查。原生重铺 PCB DRC 为 0 项，未改原理图、连接器、电源拓扑和固件。
+- [验证记录](Docs/validation.md)更新。17 项主机测试及 Zephyr R1 检查通过。PH2.0 载流、分流采样、USB 及裸焊盘工艺仍待解决。
+
 ## C36 硬件样板 · 2026-12-13
 
 - 在同一仓库保留 R1，增加 [36 mm 四层板](Hardware/NanoV1_C36/README.md)和 38 种立创候选料号。改用 J10 侧插 PH2.0 候选，1 负 2 正，实物方向沿用 SwiftThrust。未加独立电池焊盘。实心针结构待确认，2 A 不能覆盖四台 0716 的合计额定电流。

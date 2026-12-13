@@ -1,6 +1,6 @@
 {
   "archive": "NanoV1_C36.epro2",
-  "sha256": "47e381870478f31c1d8f5698531fd02e971f76dea29a91b3765e2473ab0c6295",
+  "sha256": "66596eca17af8eb0c4db6096570c643af7856a01a15961412e0067dad8f191d5",
   "documents": {
     "SYMBOL": 111,
     "DEVICE": 111,
@@ -60,21 +60,21 @@
     "d841ad67f75d7931": 1,
     "9e9589d76b4cc9a0": 18
   },
-  "teardrops": 250,
+  "teardrops": 716,
   "audit": {
     "pad": 358,
     "track": 947,
     "via": 211,
-    "fill": 294,
+    "fill": 760,
     "nets": 71,
-    "teardrop_pairs": 250,
-    "uncovered_candidates": 613,
-    "records": 262,
+    "teardrop_pairs": 716,
+    "uncovered_candidates": 147,
+    "records": 728,
     "nearby_gap_mm": {
-      "fill/fill": 0.253957,
-      "fill/pad": 0.251818,
-      "fill/track": 0.251761,
-      "fill/via": 0.251919,
+      "fill/fill": 0.165915,
+      "fill/pad": 0.155348,
+      "fill/track": 0.154573,
+      "fill/via": 0.155716,
       "pad/pad": 0.2,
       "pad/track": 0.155,
       "pad/via": 0.155788,

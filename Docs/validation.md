@@ -1,5 +1,11 @@
 # Nano V1 软件验证记录
 
+## C36 TD2 复核 · 2026-12-13
+
+固件仍为 0.2.0，PC、Arm FreeRTOS、Zephyr R1 三个增量构建均无待编译目标。CTest 17/17 通过，含飞行与电机 SIL。激活 Zephyr 工作区后，R1 设备树和 ELF 检查通过。资源数字见下方 C36 记录。无上电、烧录、解锁或电机动作。
+
+[复核记录](../Hardware/NanoV1_C36/README.md)及[回读](../Hardware/NanoV1_C36/verification.json)覆盖 716 个泪滴、四层铜区、异网间距和连通。原生重铺 PCB DRC 为 0 项。内存副本删除 1 个泪滴后可触发端点指纹不匹配错误。U1.49 仍有四个填孔工艺警告。独立的 NanoV1_TX 遥控器台架沿用 v1 协议，未在飞控工程加入发射机代码。
+
 ## C36 硬件回归 · 2026-12-13
 
 固件维持 0.2.0。PC、FreeRTOS 和 Zephyr 增量构建均为最新，无需重新编译。重跑 CTest，17/17 通过，含 flight_sil、motor_sil、motor_fft。Zephyr R1 设备树和 ELF 复查通过，含 20 个引脚、时钟、串口与 TIM4 禁用。FreeRTOS 的 Flash / SRAM 为 36,804 / 25,560 B，Zephyr 的 Flash / RAM 链接跨度为 41,168 / 19,416 B。未执行硬件测试。
