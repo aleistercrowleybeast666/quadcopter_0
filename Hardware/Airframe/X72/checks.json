@@ -1,0 +1,143 @@
+{
+  "parts": {
+    "Chassis": {
+      "size_mm": [
+        60.3117,
+        60.3117,
+        17.8
+      ],
+      "single_solid": true,
+      "volume_mm3": 4272.357
+    },
+    "Canopy": {
+      "size_mm": [
+        35.7,
+        35.7,
+        21.45
+      ],
+      "single_solid": true,
+      "volume_mm3": 1405.273
+    },
+    "Skid": {
+      "size_mm": [
+        42.55,
+        53.175,
+        15.4
+      ],
+      "single_solid": true,
+      "volume_mm3": 2466.795
+    },
+    "Guard1": {
+      "size_mm": [
+        36.7,
+        36.7,
+        13.75
+      ],
+      "single_solid": true,
+      "volume_mm3": 1024.494
+    },
+    "Guard2": {
+      "size_mm": [
+        36.7,
+        36.7,
+        13.75
+      ],
+      "single_solid": true,
+      "volume_mm3": 1024.494
+    },
+    "Guard3": {
+      "size_mm": [
+        36.7,
+        36.7,
+        13.75
+      ],
+      "single_solid": true,
+      "volume_mm3": 1024.494
+    },
+    "Guard4": {
+      "size_mm": [
+        36.7,
+        36.7,
+        13.75
+      ],
+      "single_solid": true,
+      "volume_mm3": 1024.494
+    }
+  },
+  "structure_mm": [
+    87.6117,
+    87.6117,
+    47.3
+  ],
+  "display_mm": [
+    87.6117,
+    87.6117,
+    79.12
+  ],
+  "reference_density_g_cm3": 1.24,
+  "mass_g": 15.181,
+  "no_guards_g": 10.099,
+  "prop_spacing_mm": 19.912,
+  "radial_gap_mm": 2.0,
+  "plug_vertical_margin_mm": 1.0,
+  "cell_clearance_mm": 5.4,
+  "sensor_clearance_mm": 8.8,
+  "wheelbase_mm": 72.0,
+  "prop_diameter_mm": 31.0,
+  "component_count": 111,
+  "static_intersections": 0,
+  "bore_mm": 7.12,
+  "diameter_mm": 7.0,
+  "swept_mm": [
+    16.8,
+    24.0
+  ],
+  "freecad": "1.1.3",
+  "stl": {
+    "Chassis": {
+      "triangles": 13936,
+      "watertight": true,
+      "connected": true,
+      "self_intersections": false,
+      "volume_mm3": 4271.044
+    },
+    "Skid": {
+      "triangles": 8200,
+      "watertight": true,
+      "connected": true,
+      "self_intersections": false,
+      "volume_mm3": 2466.682
+    },
+    "Canopy": {
+      "triangles": 11108,
+      "watertight": true,
+      "connected": true,
+      "self_intersections": false,
+      "volume_mm3": 1405.148
+    },
+    "Guard_x4": {
+      "triangles": 1800,
+      "watertight": true,
+      "connected": true,
+      "self_intersections": false,
+      "volume_mm3": 1022.882
+    },
+    "BoreCoupon": {
+      "triangles": 2344,
+      "watertight": true,
+      "connected": true,
+      "self_intersections": false,
+      "volume_mm3": 564.684
+    },
+    "ServiceCap": {
+      "triangles": 10716,
+      "watertight": true,
+      "connected": true,
+      "self_intersections": false,
+      "volume_mm3": 686.389
+    }
+  },
+  "FCStd_readback": true,
+  "NanoV1_X72_Frame.step": 7,
+  "NanoV1_X72_Assembly.step": 167
+}

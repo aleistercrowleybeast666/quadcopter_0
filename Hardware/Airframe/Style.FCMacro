@@ -1,0 +1,54 @@
+"""Optional presentation pass. Run inside FreeCAD after Build.ps1."""
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+import traceback
+import zipfile
+import os
+
+base=Path(__file__).resolve().parent
+log=base/'build'/'appearance.txt'
+def apply_color(variant):
+    path=base/variant/('NanoV1_'+variant+'.FCStd')
+    if any(doc.FileName and Path(doc.FileName).resolve()==path for doc in App.listDocuments().values()):
+        raise RuntimeError('Close the target first: '+str(path))
+    document=App.openDocument(str(path))
+    out=base/'build'/path.name
+    try:
+        for item in document.Objects:
+            if not hasattr(item,'SurfaceRGB'): continue
+            rgb=tuple(v/255. for v in bytes.fromhex(item.SurfaceRGB))
+            item.ViewObject.ShapeColor=rgb
+            item.ViewObject.LineColor=tuple(v*.65 for v in rgb)
+            item.ViewObject.DisplayMode='Shaded'
+            item.ViewObject.Deviation=0.12
+            item.ViewObject.AngularDeflection=8.
+        document.recompute()
+        view=Gui.activeDocument().activeView()
+        view.setCameraOrientation(App.Rotation(App.Vector(0,0,0),App.Vector(0,0,1),App.Vector(.32,1.,.67),'ZYX'))
+        view.fitAll()
+        Gui.updateGui()
+        document.saveAs(str(out))
+    finally:
+        App.closeDocument(document.Name)
+    with zipfile.ZipFile(out) as z:
+        assert 'GuiDocument.xml' in z.namelist()
+    check_doc=App.openDocument(str(out))
+    try:
+        assert len(check_doc.Airframe.Group)==7
+        for item in check_doc.Airframe.Group:
+            assert item.Shape.isValid() and len(item.Shape.Solids)==1
+        assert check_doc.Canopy.ViewObject.ShapeColor[0]>.85
+        assert check_doc.Chassis.ViewObject.ShapeColor[0]<.2
+    finally:
+        App.closeDocument(check_doc.Name)
+    out.replace(path)
+
+try:
+    for variant in ('X82','X72'): apply_color(variant)
+    log.write_text('Appearance and seven frame solids verified for both variants')
+except Exception:
+    log.write_text(traceback.format_exc(),encoding='utf-8')
+finally:
+    if os.environ.get('NANOV1_PRIVATE_GUI')=='1' and not App.listDocuments():
+        Gui.getMainWindow().close()
