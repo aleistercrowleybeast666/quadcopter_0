@@ -1,0 +1,6 @@
+board:
+  name: nano_v1_r1
+  full_name: Nano V1 R1 STM32G474CEU6 bench
+  vendor: others
+  socs:
+    - name: stm32g474xx

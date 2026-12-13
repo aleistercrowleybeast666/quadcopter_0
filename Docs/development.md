@@ -1,5 +1,7 @@
 # 开发环境、来源和阶段状态
 
+2026-12-13 更新。实板开发转入 [Zephyr 4.5.0 测试目标](zephyr.md)，使用本机现有 west 工作区与 SDK。PC 与 FreeRTOS 构建保留，当前 ARM GCC 位置为 `D:/Tools/Environment/ArmGNU/14.3-rel1/bin/arm-none-eabi-gcc.exe`。机械源和环境见 [X 系列整机](../Hardware/Airframe/README.md)。下面保留 0.1.0 建仓记录。
+
 2026-12-03 在 Windows / PowerShell 的空工作区 `D:/stm32_project/quadcopter_0` 初始化独立 Git 仓库。第三方依赖复制进本仓库，源码构建仅依赖 PATH 中的工具。无需访问相邻工程。
 
 | 本机工具 | 实际位置或版本 |

@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(NanoV1 VERSION 0.1.0 LANGUAGES C)
+project(NanoV1 VERSION 0.2.0 LANGUAGES C)
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
 set(CMAKE_C_EXTENSIONS OFF)
@@ -8,6 +8,7 @@ add_library(nano_core STATIC
     Application/app.c BSP/Board/board.c BSP/Port/motor_pwm.c BSP/Configuration/flight_profile.c
     Modules/Math/nano_math.c Modules/Navigation/attitude.c
     Modules/FlightControl/flight_control.c Modules/Safety/safety.c Modules/Sensors/imu_filter.c
+    Modules/Sensors/flow.c
     Modules/Diagnostics/diagnostics.c Drivers/ICM42688/icm42688.c Drivers/ICM42688/icm_acquisition.c
     Modules/Communication/protocol.c Modules/Communication/wire.c
     Modules/Storage/parameters.c Modules/Storage/flight_log.c Modules/Storage/nor_storage.c
@@ -40,6 +41,11 @@ else()
         nano_test(test_motor_pool Tests/Unit/test_motor_pool.c)
         target_sources(test_motor_pool PRIVATE BSP/Port/motor_pool.c)
         nano_test(test_imu Tests/Unit/test_imu.c)
+        nano_test(test_bmp390 Tests/Unit/test_bmp390.c)
+        target_sources(test_bmp390 PRIVATE Drivers/BMP390/bmp390.c)
+        target_include_directories(test_bmp390 PRIVATE Drivers/BMP390)
+        target_compile_options(test_bmp390 PRIVATE -Wdouble-promotion)
+        nano_test(test_flow Tests/Unit/test_flow.c)
         nano_test(test_services Tests/Unit/test_services.c)
         nano_test(test_devices Tests/Unit/test_services_devices.c)
         nano_test(test_capture Tests/Unit/test_capture.c)

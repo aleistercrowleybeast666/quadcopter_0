@@ -1,0 +1,2 @@
+config BOARD_NANO_V1_R1
+	select SOC_STM32G474XX

@@ -1,10 +1,12 @@
 # Nano V1 微型四轴飞控
 
-本仓库提供 STM32G474CE 飞控目标、同源 PC 算法测试和轻量闭环 SIL。当前版本为 **0.1.0**。默认目标为引脚未分配的临时板，上电进入锁定流程。可运行的飞行和电机闭环均使用软件模型。
+**0.2.0** 开始以 [Zephyr R1 传感器台架](Docs/zephyr.md)作为实板移植入口。STM32G474CEU6 目标使用 R1 引脚与独立构建目录，采集 IMU、气压和可选串口光流测距，电机和图传保持关闭。保留原 FreeRTOS 临时目标、同源 PC 测试和轻量闭环 SIL。控制器闭环仅在软件模型上验证。
+
+硬件资料包括 [R1 四层板与接线](Hardware/NanoV1_R1/README.md)、[X82 / X72 整机与打印件](Hardware/Airframe/README.md)、[电机和图传选型](Docs/micro_platform.md)以及[光流与测距](Docs/flow.md)。整机尚未试装或通电，PH2.0 载流及分流器取样仍须复核。
 
 ## 构建与测试
 
-在仓库根目录的 PowerShell 执行。两个构建目录使用不同编译器。
+Zephyr 用单独的 [west 构建和板级检查命令](Docs/zephyr.md)。以下为 PC 和 FreeRTOS 回归命令，在仓库根目录的 PowerShell 执行。
 
 ```powershell
 cmake -S . -B build/host -G Ninja -DCMAKE_BUILD_TYPE=Release
@@ -30,4 +32,4 @@ cmake --build build/arm
 | [通信、参数与日志](Docs/services.md) | 版本化协议、FLRC、配置权限、NOR 事务与日志格式 |
 | [验证记录](Docs/validation.md) | 工程测试、SIL 误差、时延、Flash/RAM 和未验证指标 |
 
-外部工程中的可复用代码由来源清单追溯。本仓库没有烧录动作、遥控器、地面站或 PCB 工程。
+外部工程中的可复用代码由来源清单追溯。构建不会烧录、解锁或启动电机。未开发遥控器或地面站。

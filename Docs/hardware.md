@@ -1,5 +1,7 @@
 # 板级固件接口与标定要求
 
+0.2.0 中 [Zephyr R1](zephyr.md) 已将 SPI1/2、DRDY、J2 诊断和 J4 单向接收绑定到设备树。J4 可接 [MTF-02](flow.md) 的 3.3 V 逻辑信号，模块需另外提供稳压 5 V。J100 仅有受控 1S，模拟视频不经过主控。十路 ADC 仍待适配。安装位和载流边界见 [机架](../Hardware/Airframe/README.md) 与 [动力及图传](micro_platform.md)。
+
 2026-12-13 已建立 [R1 四层样板](../Hardware/NanoV1_R1/README.md)及[引脚候选表](../Hardware/NanoV1_R1/mcu.md)。图纸对应的 PCB 已完成布线与设计规则检查，尚未完成样板验证。下文的未分配状态指当前固件 BSP，R1 引脚、ADC 标定和实际输出均未启用。
 
 目标为 STM32G474CEU6、1S 和四台有刷电机。当前 BSP 使用板型标识区分未分配的 G474 和 SIL。所有 GPIO、SPI、ADC 实例、比较通道、DMA 请求、定时器互联、晶振和安装方位均待 PCB 定案。下表用于核对可行的 MCU 外设组合。

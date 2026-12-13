@@ -1,5 +1,7 @@
 # G474 临时目标与实时调度
 
+本文记录 FreeRTOS 回归目标。使用 R1 板级定义的 Zephyr 应用见 [Zephyr 传感器台架](zephyr.md)，两者的时钟、内存布局与线程配置不同。
+
 ## 启动、时钟与存储
 
 目标为 STM32G474CE 裸机 ELF。ST 启动表设置 MSP，执行 SystemInit、复制 .data、清零 .bss，随后进入 main。启动使用复位后的内部 HSI16，运行时检查 HCLK。工程没有晶振及稳压档位假设。170 MHz 是后续板级时钟树的设计目标。Flash 容量为 512 KiB，普通 SRAM 为 96 KiB，单列的 CCM SRAM 为 32 KiB。链接器在普通 SRAM 预算中预留 2048 B 的中断栈并检查段溢出。当前 CCM 占用为零。DMA 缓冲的地址可达性、对齐和总线竞争应在实际 DMA 配置下复核。[ST 器件资料](https://www.st.com/resource/en/datasheet/stm32g474ce.pdf)

@@ -1,5 +1,11 @@
 # 版本记录
 
+## 0.2.0 · 2026-12-13
+
+- 新增 [Zephyr R1](Docs/zephyr.md) 独立传感器台架，静态线程处理 ICM、姿态、BMP390 和可选 Micolink 光流测距。生成镜像与 R1 核对 20 个引脚。TIM4、电机和图传保持关闭。原有 FreeRTOS 与 PC 测试入口保留。
+- 增加 SPI 温压补偿、光流串口解析和两套故障注入测试。两种 ARM 目标编译通过，[PC 回归](Docs/validation.md) 17/17 通过，未上电。
+- 新增 [X82 / X72 FreeCAD 整机源](Hardware/Airframe/README.md)，含电机筒、可拆护圈、双滑橇、后插电池托、下视光流座和 FPV 上盖。生成物在本机 `D:\3D_model\NanoV1_X`。补充[小型化、FPV 和供电评估](Docs/micro_platform.md)，未变更 R1 PCB。机械试装、推力和载流均待验证。
+
 ## 硬件 R1 · 2026-12-13
 
 - 增加 [Nano V1 四层飞控样板](Hardware/NanoV1_R1/README.md)、五页原理图、BOM、接口表、选型记录和归档回读检查。固件版本仍为 0.1.0，BSP 未启用。
