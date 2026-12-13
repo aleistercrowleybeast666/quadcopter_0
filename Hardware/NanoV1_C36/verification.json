@@ -1,0 +1,113 @@
+{
+  "archive": "NanoV1_C36.epro2",
+  "sha256": "47e381870478f31c1d8f5698531fd02e971f76dea29a91b3765e2473ab0c6295",
+  "documents": {
+    "SYMBOL": 111,
+    "DEVICE": 111,
+    "SCH": 1,
+    "SCH_PAGE": 5,
+    "FOOTPRINT": 27,
+    "PCB": 1,
+    "BOARD": 1
+  },
+  "components": 111,
+  "sourcing": {
+    "positions": 108,
+    "candidate_codes": 38,
+    "missing": [
+      "U103",
+      "U13"
+    ]
+  },
+  "sides": {
+    "1": 69,
+    "2": 42
+  },
+  "schematic_wires": 326,
+  "matched_pins": 358,
+  "unconnected": 11,
+  "mounting_holes": [
+    [
+      -15.25,
+      -15.25,
+      2.2
+    ],
+    [
+      -15.25,
+      15.25,
+      2.2
+    ],
+    [
+      15.25,
+      -15.25,
+      2.2
+    ],
+    [
+      15.25,
+      15.25,
+      2.2
+    ]
+  ],
+  "layers": {
+    "1": "TOP",
+    "15": "SIGNAL",
+    "16": "SIGNAL",
+    "2": "BOTTOM"
+  },
+  "poured_pieces": {
+    "1eb235257b834370": 24,
+    "a13c74feabd2ee74": 1,
+    "d841ad67f75d7931": 1,
+    "9e9589d76b4cc9a0": 18
+  },
+  "teardrops": 250,
+  "audit": {
+    "pad": 358,
+    "track": 947,
+    "via": 211,
+    "fill": 294,
+    "nets": 71,
+    "teardrop_pairs": 250,
+    "uncovered_candidates": 613,
+    "records": 262,
+    "nearby_gap_mm": {
+      "fill/fill": 0.253957,
+      "fill/pad": 0.251818,
+      "fill/track": 0.251761,
+      "fill/via": 0.251919,
+      "pad/pad": 0.2,
+      "pad/track": 0.155,
+      "pad/via": 0.155788,
+      "track/track": 0.16,
+      "track/via": 0.155,
+      "via/via": 0.158276
+    },
+    "errors": {},
+    "warnings": {
+      "ep_filled_via_required": 4
+    }
+  },
+  "first_errors": [],
+  "first_warnings": [
+    {
+      "issue": "ep_filled_via_required",
+      "via": "fb4ce635e1d9d9e2",
+      "pad": "U1.49"
+    },
+    {
+      "issue": "ep_filled_via_required",
+      "via": "071fd241cf18f065",
+      "pad": "U1.49"
+    },
+    {
+      "issue": "ep_filled_via_required",
+      "via": "d0da8da71670c42e",
+      "pad": "U1.49"
+    },
+    {
+      "issue": "ep_filled_via_required",
+      "via": "04297f17f1301324",
+      "pad": "U1.49"
+    }
+  ]
+}

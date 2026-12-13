@@ -1,0 +1,41 @@
+﻿Designator,Quantity,Manufacturer Part,LCSC Part #,Footprint,Requirement,Review,Link
+C102,1,CL10B225KP8NNNC,C100082,0603,2.2uF,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C100082.html
+"J11,J12,J13,J14",4,530470210,C114130,MX125_53047,53047-0210,1.25 mm 直插。须复核电机线束锁扣及极性。,https://www.lcsc.com/product-detail/C114130.html
+"R101,R11,R15",3,0402WGF1001TCE,C11702,0402,1k,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C11702.html
+U1,1,STM32G474CEU6,C1235412,QFN48,STM32G474CEU6,复核 EP、订货后缀和供货。,https://www.lcsc.com/de/product-detail/Microcontrollers-MCU-MPU-SOC_STMicroelectronics-STM32G474CEU6_C1235412.html
+J2,1,B-2100S03P-A110,C124376,HDR254_3,UART 2.54,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C124376.html
+J1,1,B-2100S05P-A110,C124379,HDR254_5,SWD 2.54,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C124379.html
+"C100,C21,C22,C23,C24,C6",6,CL05B103KB5NNNC,C15195,0402,10nF,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C15195.html
+"C1,C101,C103,C104,C105,C106,C11,C15,C16,C18,C19,C2,C20,C200,C3,C4,C8",17,CL05B104KO5NNNC,C1525,0402,100nF,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C1525.html
+U10,1,TPS63031DSKR,C15516,DSK0010A,TPS63031DSKR,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C15516.html
+C109,1,CL10A105KB8NNNC,C15849,0603,1uF 10V,50 V 候选，满足最低 10 V。,https://www.lcsc.com/product-detail/C15849.html
+C108,1,CL21A106KPFNNNE,C17024,0805,10uF 10V,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C17024.html
+C5,1,CL10A475KP8NNNC,C1705,0603,4.7u,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C1705.html
+J10,1,S2B-PH-K-S(LF)(SN),C173752,PH2_S2B_PH_K_S,S2B-PH-K-S(LF)(SN),仅接受实心针。待供应商书面或截面确认。2 A，1 负 2 正，禁止以额定以上电流放行。,https://www.lcsc.com/product-detail/C173752.html
+U100,1,ICM-42688-P,C1850418,ICM42688_LGA14,ICM-42688-P,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C1850418.html
+Y1,1,XC2EL89COO-114YLC-8M,C19272773,X3225,8MHz CL=12pF,复核 ESR、寄生电容和起振裕量。,https://item.szlcsc.com/20552930.html
+FB1,1,BLM18AG601SN1D,C19330,0603,600R@100MHz,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C19330.html
+C107,1,CL10A106KP8NNNC,C19702,0603,10uF,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C19702.html
+U11,1,INA181A1IDBVR,C2058943,DBV0006A,INA181A1IDBVR,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C2058943.html
+"Q11,Q12,Q13,Q14",4,AO3400A,C20917,SOT23,AO3400A,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C20917.html
+U104,1,TPS22919DCKR,C2149796,TI_DCK0006A,TPS22919DCKR,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C2149796.html
+"R16,R17,R18,R19",4,0402WGF1000TCE,C25076,0402,100R,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C25076.html
+"R21,R31,R41,R51",4,0402WGF2200TCE,C25091,0402,220R,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C25091.html
+R107,1,0402WGF1003TCE,C25741,0402,100k,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C25741.html
+"R1,R100,R102,R103,R104,R105,R106,R22,R32,R42,R52",11,0402WGF1002TCE,C25744,0402,10k,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C25744.html
+R14,1,0402WGF2702TCE,C25771,0402,27k 1%,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C25771.html
+"R12,R13,R23,R24,R33,R34,R43,R44,R53,R54",10,RT0402BRD074K7L,C281778,0402,4.7k 0.1%,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C281778.html
+"C10,C12,C13",3,CL21A226MPQNNNE,C29277,0805,22uF 10V X5R,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C29277.html
+"C201,C202",2,CL05C180JB5NNNC,C307443,0402,18p C0G,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C307443.html
+L10,1,XFL3012-152MEC,C3911624,XFL3012,1.5uH XFL3012-152MEC,核实饱和电流、焊盘和库存。,https://www.lcsc.com/product-detail/C3911624.html
+U12,1,TLV9001IDBVR,C398363,DBV0005A,TLV9001IDBVR,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C398363.html
+"R20,R30,R40,R50",4,WSLP1206R0200FEA,C441558,WSL1206_20m,20mR 1% 0.25W,1 W 候选。1.65 × 1.93 mm、间隔 1.80 mm 与 WSLP 图纸相符，待核温漂与散热。,https://www.lcsc.com/pl/product-detail/C441558.html
+"D11,D12,D13,D14",4,"PMEG2020EH,115",C456104,SOD123F,PMEG2020EH,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C456104.html
+U101,1,BMP390,C5124834,BMP390_LGA10,BMP390,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C5124834.html
+"C7,C9",2,CL05A105KA5NQNC,C52923,0402,1u,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C52923.html
+"C17,C25,C26,C27,C28",5,GRM1555C1H101JA01D,C77177,0402,100pF C0G,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C77177.html
+R10,1,WSL25125L000FEA,C844900,WSL2512_5m,5mR 1% 1W,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_Vishay-Intertech-WSL25125L000FEA_C844900.html
+C14,1,CL31A476MPHNNNE,C96123,1206,47uF 10V X5R,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C96123.html
+U102,1,W25Q128JVSIQ,C97521,SOIC8_208,W25Q128JVSIQ,候选，待核库存、封装与规格。,https://www.lcsc.com/product-detail/C97521.html
+U103,1,E28-2G4M12SX,,EBYTE_E28_2G4M12SX,E28-2G4M12SX,未核实立创编号，保留原型号，不自动替换。,
+U13,1,INA4181A2IPWR,,PW0020A,INA4181A2IPWR,未核实立创编号，保留原型号，不自动替换。,

@@ -1,0 +1,32 @@
+{
+  "X82": {
+    "bodies": [
+      "Chassis",
+      "Canopy",
+      "Skid",
+      "Guard1",
+      "Guard2",
+      "Guard3",
+      "Guard4",
+      "ServiceCap"
+    ],
+    "envelopes": 126,
+    "pairs": 995,
+    "intersections_mm3": []
+  },
+  "X72": {
+    "bodies": [
+      "Chassis",
+      "Canopy",
+      "Skid",
+      "Guard1",
+      "Guard2",
+      "Guard3",
+      "Guard4",
+      "ServiceCap"
+    ],
+    "envelopes": 126,
+    "pairs": 995,
+    "intersections_mm3": []
+  }
+}

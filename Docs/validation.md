@@ -1,5 +1,11 @@
 # Nano V1 软件验证记录
 
+## C36 硬件回归 · 2026-12-13
+
+固件维持 0.2.0。PC、FreeRTOS 和 Zephyr 增量构建均为最新，无需重新编译。重跑 CTest，17/17 通过，含 flight_sil、motor_sil、motor_fft。Zephyr R1 设备树和 ELF 复查通过，含 20 个引脚、时钟、串口与 TIM4 禁用。FreeRTOS 的 Flash / SRAM 为 36,804 / 25,560 B，Zephyr 的 Flash / RAM 链接跨度为 41,168 / 19,416 B。未执行硬件测试。
+
+[C36 回读](../Hardware/NanoV1_C36/verification.json)通过。另在内存副本分别清空 J10 通道 ID、反接 J10 焊盘网络、还原 RF_RST 间距 0.149 mm 的旧转角，分别触发器件关联、网表一致性和间距错误。见[板图、BOM 及机械验证范围](../Hardware/NanoV1_C36/README.md)。
+
 ## 0.2.0 · 2026-12-13
 
 PC Release 重新编译，CTest **17/17 通过**，包括下文 15 项和两个新增测试。未烧录或接入实板。
