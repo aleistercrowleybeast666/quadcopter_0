@@ -17,6 +17,7 @@ from shapely import Point, LineString, STRtree
 
 import audit
 import routing
+import return_paths
 from lay import fp as packages, geometry as expected_geometry, parts, pose, uid
 
 _MIL = .0254
@@ -324,14 +325,20 @@ def run(path=_PATH):
     pairs = sorted((v['layerId'], v['netName'], *sorted(v['refs']))
                    for v in pcb['TEARDROP'].values())
     fingerprint = hashlib.sha256(json.dumps(pairs).encode()).hexdigest()
-    _check(len(set(pairs)) == len(pairs) == 668 and
-           fingerprint == '543ab0afcb852b9005fe8bf99e98d82ad6223bdd60f22bd6638af7f9ebdc746e',
+    _check(len(set(pairs)) == len(pairs) == 653 and
+           fingerprint == '23521c14afba4d753daf8b6e938dcfaa2f7e2c70ff6577dee94f665571d17e4e',
            'C36 teardrop pair mismatch (missing, duplicate or reassigned)')
     records = [(k, i, v) for k in ('REGION','POUR','POURED','TEARDROP') for i,v in pcb[k].items()]
     data = dict(ids=ids, pads=pads, tracks=tracks, vias=vias, ep_via_exceptions=ep)
+    # U100 nominal body projection. Keep drills outside the IMU package.
+    x0, y0, x1, y1 = envelopes['U100']['box']
+    _check(all(math.hypot(max(x0-x, 0, x-x1), max(y0-y, 0, y-y1)) > drill/2
+               for _, x, y, dia, drill, key in vias), 'Drill under U100')
     routes = routing.inspect(data)
     for check in ('off_grid', 'bends90', 'bends135', 'exposed_acute_branches', 'free_ends'):
         _check(routes[check] == 0, f'Unexpected routing {check} = {routes[check]}')
+    returns = return_paths.inspect(data, records, ('SPI1_SCK', 'HSE_IN', 'HSE_OUT', 'USB_DM'))
+    return_paths.check(returns)
     result = audit.audit(data, records)
     return dict(archive=path.name, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
                 documents={k:len(v) for k,v in docs.items()}, components=len(ids),
@@ -341,6 +348,7 @@ def run(path=_PATH):
                 layers=_STACK, poured_pieces={json.loads(i)[1]:len(v['pourFill'])
                                              for i,v in pcb['POURED'].items()},
                 teardrops=len(pcb['TEARDROP']), audit=result['stats'], routing=routes,
+                return_paths=returns,
                 first_errors=result['errors'][:8], first_warnings=result['warnings'][:8])
 
 

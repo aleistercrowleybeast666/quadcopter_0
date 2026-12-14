@@ -1,6 +1,6 @@
 {
   "archive": "NanoV1_C36.epro2",
-  "sha256": "aad7515ad3232059f7803f5a87d6e50812e393509ddcf77d6f9e9f4b244f9e5b",
+  "sha256": "8763039a7a492d52babe23329e3b817efb435e6e640b57bc51e0f3bb3aec79d0",
   "documents": {
     "SYMBOL": 111,
     "DEVICE": 111,
@@ -55,30 +55,30 @@
     "2": "BOTTOM"
   },
   "poured_pieces": {
-    "1eb235257b834370": 23,
+    "1eb235257b834370": 20,
     "a13c74feabd2ee74": 1,
     "d841ad67f75d7931": 1,
-    "9e9589d76b4cc9a0": 17
+    "9e9589d76b4cc9a0": 19
   },
-  "teardrops": 668,
+  "teardrops": 653,
   "audit": {
     "pad": 358,
-    "track": 989,
-    "via": 203,
-    "fill": 710,
+    "track": 980,
+    "via": 199,
+    "fill": 694,
     "nets": 71,
-    "teardrop_pairs": 668,
-    "uncovered_candidates": 210,
-    "records": 680,
+    "teardrop_pairs": 653,
+    "uncovered_candidates": 212,
+    "records": 665,
     "nearby_gap_mm": {
-      "fill/fill": 0.17249,
-      "fill/pad": 0.155348,
-      "fill/track": 0.154573,
+      "fill/fill": 0.189733,
+      "fill/pad": 0.154104,
+      "fill/track": 0.1715,
       "fill/via": 0.155716,
       "pad/pad": 0.2,
-      "pad/track": 0.155,
+      "pad/track": 0.153553,
       "pad/via": 0.155788,
-      "track/track": 0.156101,
+      "track/track": 0.16,
       "track/via": 0.155,
       "via/via": 0.158276
     },
@@ -89,40 +89,80 @@
   },
   "routing": {
     "off_grid": 0,
-    "bends45": 568,
+    "bends45": 567,
     "bends90": 0,
     "bends135": 0,
-    "branches": 58,
-    "right_angle_branches": 49,
-    "acute_branches": 10,
+    "branches": 61,
+    "right_angle_branches": 55,
+    "acute_branches": 9,
     "exposed_acute_branches": 0,
-    "pad_ends": 311,
-    "centered_ends": 276,
-    "pad_exits": 418,
-    "centered_exits": 305,
+    "pad_ends": 321,
+    "centered_ends": 280,
+    "pad_exits": 428,
+    "centered_exits": 316,
     "free_ends": 0,
-    "length_mm": 1159.93
+    "length_mm": 1156.55
+  },
+  "return_paths": {
+    "L2_pieces": 1,
+    "L2_main_mm2": 1026.33,
+    "L2_explicit_traces": 0,
+    "ground_vias": 66,
+    "ground_vias_outside_L2": 0,
+    "L3_pieces": 1,
+    "L3_pour_mm2": 831.75,
+    "L3_largest_connected_area_after_0p4mm_inset_mm2": 521.66,
+    "L3_routed_mm": 191.82,
+    "bus_via_count": 23,
+    "bus_nearest_ground_mean_mm": 1.745,
+    "bus_nearest_ground_max_mm": 2.955,
+    "traces": {
+      "SPI1_SCK": {
+        "length_mm": 2.8232,
+        "vias": 0,
+        "top_mm": 2.8232,
+        "top_outside_main_L2_mm": 0.0
+      },
+      "HSE_IN": {
+        "length_mm": 5.612,
+        "vias": 0,
+        "top_mm": 5.612,
+        "top_outside_main_L2_mm": 0.0
+      },
+      "HSE_OUT": {
+        "length_mm": 4.3093,
+        "vias": 0,
+        "top_mm": 4.3093,
+        "top_outside_main_L2_mm": 0.0
+      },
+      "USB_DM": {
+        "length_mm": 8.5432,
+        "vias": 0,
+        "top_mm": 8.5432,
+        "top_outside_main_L2_mm": 0.0
+      }
+    }
   },
   "first_errors": [],
   "first_warnings": [
     {
       "issue": "ep_filled_via_required",
-      "via": "fb4ce635e1d9d9e2",
+      "via": "317e257141085964",
       "pad": "U1.49"
     },
     {
       "issue": "ep_filled_via_required",
-      "via": "071fd241cf18f065",
+      "via": "0af2a9b46cd8054b",
       "pad": "U1.49"
     },
     {
       "issue": "ep_filled_via_required",
-      "via": "d0da8da71670c42e",
+      "via": "e533c9fabcf2a33e",
       "pad": "U1.49"
     },
     {
       "issue": "ep_filled_via_required",
-      "via": "04297f17f1301324",
+      "via": "267dbe7d33ddabd1",
       "pad": "U1.49"
     }
   ]

@@ -2,7 +2,7 @@
 
 **0.2.0** 开始以 [Zephyr R1 传感器台架](Docs/zephyr.md)作为实板移植入口。STM32G474CEU6 目标使用 R1 引脚与独立构建目录，采集 IMU、气压和可选串口光流测距，电机和图传保持关闭。保留原 FreeRTOS 临时目标、同源 PC 测试和轻量闭环 SIL。控制器闭环仅在软件模型上验证。
 
-硬件资料包括 [C36_45 飞控板、走线及泪滴复核](Hardware/NanoV1_C36/README.md)、[R1 四层板与接线](Hardware/NanoV1_R1/README.md)、[X82 / X72 整机与打印件](Hardware/Airframe/README.md)、[电机和图传选型](Docs/micro_platform.md)以及[光流与测距](Docs/flow.md)。整机尚未试装或通电，PH2.0 载流及分流器取样仍须复核。
+硬件资料包括 [C36_G2 飞控板、地平面与布线复核](Hardware/NanoV1_C36/README.md)、[R1 四层板与接线](Hardware/NanoV1_R1/README.md)、[X82 / X72 整机与打印件](Hardware/Airframe/README.md)、[电机和图传选型](Docs/micro_platform.md)以及[光流与测距](Docs/flow.md)。整机尚未试装或通电，PH2.0 载流及分流器取样仍须复核。
 
 ## 构建与测试
 
