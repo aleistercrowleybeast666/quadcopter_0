@@ -16,6 +16,7 @@ import sys
 from shapely import Point, LineString, STRtree
 
 import audit
+import routing
 from lay import fp as packages, geometry as expected_geometry, parts, pose, uid
 
 _MIL = .0254
@@ -286,6 +287,11 @@ def run(path=_PATH):
            and power[1][:2] == ['GND', 12] and power[2][:2] == ['BAT_RAW', 12]
            and _same(power[1][2:4], [-1, -12.4]) and _same(power[2][2:4], [1, -12.4]),
            'Wrong PH2.0 polarity, part or pad position in top view')
+    # The FreeCAD fit check consumes its own copy of the placement data.
+    envelopes = json.loads(_PATH.with_name('envelopes.json').read_bytes())
+    _check(envelopes.keys() == pose.keys(), 'Envelope component set mismatch')
+    for ref, placement in pose.items():
+        _check(_same(envelopes[ref]['pose'], placement), f'Stale mechanical pose {ref}')
     holes = _physical(pcb)
     tracks, vias, ep = [], [], []
     for key, v in pcb['LINE'].items():
@@ -318,11 +324,14 @@ def run(path=_PATH):
     pairs = sorted((v['layerId'], v['netName'], *sorted(v['refs']))
                    for v in pcb['TEARDROP'].values())
     fingerprint = hashlib.sha256(json.dumps(pairs).encode()).hexdigest()
-    _check(len(set(pairs)) == len(pairs) == 716 and
-           fingerprint == 'cfd582d8c749cb07000cdfd8659745d2a4fc8c798176305281ede76d46159bf3',
-           'C36 TD teardrop pair mismatch (missing, duplicate or reassigned)')
+    _check(len(set(pairs)) == len(pairs) == 668 and
+           fingerprint == '543ab0afcb852b9005fe8bf99e98d82ad6223bdd60f22bd6638af7f9ebdc746e',
+           'C36 teardrop pair mismatch (missing, duplicate or reassigned)')
     records = [(k, i, v) for k in ('REGION','POUR','POURED','TEARDROP') for i,v in pcb[k].items()]
     data = dict(ids=ids, pads=pads, tracks=tracks, vias=vias, ep_via_exceptions=ep)
+    routes = routing.inspect(data)
+    for check in ('off_grid', 'bends90', 'bends135', 'exposed_acute_branches', 'free_ends'):
+        _check(routes[check] == 0, f'Unexpected routing {check} = {routes[check]}')
     result = audit.audit(data, records)
     return dict(archive=path.name, sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
                 documents={k:len(v) for k,v in docs.items()}, components=len(ids),
@@ -331,7 +340,7 @@ def run(path=_PATH):
                 unconnected=sum(not n for n in pin_nets.values()), mounting_holes=holes,
                 layers=_STACK, poured_pieces={json.loads(i)[1]:len(v['pourFill'])
                                              for i,v in pcb['POURED'].items()},
-                teardrops=len(pcb['TEARDROP']), audit=result['stats'],
+                teardrops=len(pcb['TEARDROP']), audit=result['stats'], routing=routes,
                 first_errors=result['errors'][:8], first_warnings=result['warnings'][:8])
 
 

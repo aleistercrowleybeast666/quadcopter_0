@@ -1,5 +1,10 @@
 # 版本记录
 
+## C36_45 · 2026-12-14
+
+- [四层板](Hardware/NanoV1_C36/README.md)消除 29 个普通直角折点，过孔 211 → 203，C202 在原位转 180°。修正 R10.2 宽线接入，重建 668 个泪滴与[走线对照图](Hardware/NanoV1_C36/routing.html)。
+- 回读新增角度、分支、端点和居中检查。原生 PCB DRC 0 项，CTest 17/17，固件版本不变。
+
 ## C36 TD2 · 2026-12-13
 
 - [四层板](Hardware/NanoV1_C36/README.md)补 466 个泪滴，总计 716 个。增加[逐点复核表](Hardware/NanoV1_C36/junctions.csv)及端点回归检查。原生重铺 PCB DRC 为 0 项，未改原理图、连接器、电源拓扑和固件。

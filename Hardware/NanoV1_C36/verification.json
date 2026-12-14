@@ -1,6 +1,6 @@
 {
   "archive": "NanoV1_C36.epro2",
-  "sha256": "66596eca17af8eb0c4db6096570c643af7856a01a15961412e0067dad8f191d5",
+  "sha256": "aad7515ad3232059f7803f5a87d6e50812e393509ddcf77d6f9e9f4b244f9e5b",
   "documents": {
     "SYMBOL": 111,
     "DEVICE": 111,
@@ -55,30 +55,30 @@
     "2": "BOTTOM"
   },
   "poured_pieces": {
-    "1eb235257b834370": 24,
+    "1eb235257b834370": 23,
     "a13c74feabd2ee74": 1,
     "d841ad67f75d7931": 1,
-    "9e9589d76b4cc9a0": 18
+    "9e9589d76b4cc9a0": 17
   },
-  "teardrops": 716,
+  "teardrops": 668,
   "audit": {
     "pad": 358,
-    "track": 947,
-    "via": 211,
-    "fill": 760,
+    "track": 989,
+    "via": 203,
+    "fill": 710,
     "nets": 71,
-    "teardrop_pairs": 716,
-    "uncovered_candidates": 147,
-    "records": 728,
+    "teardrop_pairs": 668,
+    "uncovered_candidates": 210,
+    "records": 680,
     "nearby_gap_mm": {
-      "fill/fill": 0.165915,
+      "fill/fill": 0.17249,
       "fill/pad": 0.155348,
       "fill/track": 0.154573,
       "fill/via": 0.155716,
       "pad/pad": 0.2,
       "pad/track": 0.155,
       "pad/via": 0.155788,
-      "track/track": 0.16,
+      "track/track": 0.156101,
       "track/via": 0.155,
       "via/via": 0.158276
     },
@@ -86,6 +86,22 @@
     "warnings": {
       "ep_filled_via_required": 4
     }
+  },
+  "routing": {
+    "off_grid": 0,
+    "bends45": 568,
+    "bends90": 0,
+    "bends135": 0,
+    "branches": 58,
+    "right_angle_branches": 49,
+    "acute_branches": 10,
+    "exposed_acute_branches": 0,
+    "pad_ends": 311,
+    "centered_ends": 276,
+    "pad_exits": 418,
+    "centered_exits": 305,
+    "free_ends": 0,
+    "length_mm": 1159.93
   },
   "first_errors": [],
   "first_warnings": [
